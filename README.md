@@ -1,5 +1,15 @@
 Applied AI Solutions for Business and Technology<br>
 Vinay veeramallu<br>
+
+## Start here
+
+This portfolio contains seven machine learning projects from my PhD coursework. Two show different sides of how I work: evaluating mistakes in a classifier and building a repeatable workflow for comparing models.
+
+- **SMS Spam Classification · Python, TensorFlow/Keras:** Trained a classifier using word counts built from training messages only. It reached 98.33% accuracy on held-out messages versus 87.65% for a baseline that marked every message as legitimate. It still missed 16 spam texts and wrongly flagged one legitimate message, a tradeoff that matters more than the headline score alone.
+- **California Housing Price Prediction · Python, scikit-learn:** Built a preprocessing pipeline for district-level housing data, compared linear, tree, and random forest models, and tuned the random forest using cross-validation.
+
+[Open the project notebooks](https://drive.google.com/drive/folders/1_XPbGBj8vt2T7NuYd-rgQSafGblFjqwa?usp=sharing)
+
 Reflection section<br>
 1. What I learned across all modules<br>
 A. Across these seven projects, I learned how to take a machine learning problem from raw data to a result I could explain. The California housing notebook taught me how to frame a regression problem and compare models using prediction error. The classification and decision tree notebooks taught me to look beyond accuracy: a model can score well overall and still miss the cases that matter. In the wine classification project, I saw how scaling the inputs improved a linear SVM. In the dimensionality reduction project, PCA sped up one model but slowed down another. Those results taught me to measure the impact of a change rather than assume it will help. The Keras and SMS spam projects brought those lessons together through neural network training, validation, and testing.
